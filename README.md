@@ -25,8 +25,10 @@ L'état est relu toutes les 10 secondes, et 2 secondes après chaque commande.
 
 ## Installation
 
-1. Copier le dossier `custom_components/yamaha_true_x` dans le dossier
-   `config/custom_components` de Home Assistant.
+1. Avec HACS : menu → « Dépôts personnalisés », ajouter l'adresse de ce dépôt
+   avec le type « Intégration », puis télécharger « Yamaha True X Sound Bar ».
+   Sans HACS : copier le dossier `custom_components/yamaha_true_x` dans le
+   dossier `config/custom_components` de Home Assistant.
 2. Redémarrer Home Assistant.
 3. La barre est proposée automatiquement dans Paramètres → Appareils et services.
    Sinon : Ajouter une intégration → « Yamaha True X Sound Bar », puis saisir
@@ -48,6 +50,11 @@ python -m venv .venv
 
 Voir [docs/protocole.md](docs/protocole.md).
 
-Testé sur une SR-X40A, micrologiciel 1.8.010000, avec deux WS-X1A et un SW-X100A.
+Testé sur une SR-X40A, micrologiciel 1.8.010000, avec deux WS-X1A et un SW-X100A,
+sous Home Assistant.
 
 Projet indépendant, sans lien avec Yamaha ni avec Home Assistant.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
