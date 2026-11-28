@@ -36,7 +36,8 @@ Particularités constatées :
 - Les volumes d'enceintes vont de −10 à +10 ; au-delà, la barre borne la valeur.
   En veille, elle ignore ces commandes.
 - `nightMode` est lu mais sa commande n'a pas été cherchée.
-- Non essayés : `setBassExtension` (présent dans l'application).
+- Toutes les commandes du tableau ont été essayées sur la barre ; la dernière,
+  `setBassExtension`, depuis Home Assistant.
 
 ## Volume principal : UPnP
 
