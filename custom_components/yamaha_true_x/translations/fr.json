@@ -1,0 +1,47 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Barre de son Yamaha True X",
+        "data": {
+          "host": "Hôte"
+        },
+        "data_description": {
+          "host": "Adresse IP de la barre de son."
+        }
+      },
+      "confirm": {
+        "description": "Voulez-vous ajouter {name} ?"
+      }
+    },
+    "error": {
+      "cannot_connect": "La barre de son n'a pas répondu à cette adresse."
+    },
+    "abort": {
+      "already_configured": "Cette barre de son est déjà configurée.",
+      "cannot_connect": "La barre de son n'a pas répondu."
+    }
+  },
+  "entity": {
+    "number": {
+      "subwoofer_volume": {
+        "name": "Volume du caisson"
+      },
+      "surround_left_volume": {
+        "name": "Volume du satellite gauche"
+      },
+      "surround_right_volume": {
+        "name": "Volume du satellite droit"
+      }
+    },
+    "switch": {
+      "clear_voice": {
+        "name": "Voix claire"
+      },
+      "bass_extension": {
+        "name": "Extension des basses"
+      }
+    }
+  }
+}

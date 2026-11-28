@@ -1,0 +1,13 @@
+{
+  "domain": "yamaha_true_x",
+  "name": "Yamaha True X Sound Bar",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/gnee/yamaha_true_x",
+  "issue_tracker": "https://github.com/gnee/yamaha_true_x/issues",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": ["python-linkplay>=0.2.12"],
+  "version": "0.1.0",
+  "zeroconf": [{ "type": "_yamaha-linkplay._tcp.local." }]
+}

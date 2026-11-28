@@ -1,0 +1,47 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Yamaha True X sound bar",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "IP address of the sound bar."
+        }
+      },
+      "confirm": {
+        "description": "Do you want to add {name}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "The sound bar did not answer at this address."
+    },
+    "abort": {
+      "already_configured": "This sound bar is already configured.",
+      "cannot_connect": "The sound bar did not answer."
+    }
+  },
+  "entity": {
+    "number": {
+      "subwoofer_volume": {
+        "name": "Subwoofer volume"
+      },
+      "surround_left_volume": {
+        "name": "Surround left volume"
+      },
+      "surround_right_volume": {
+        "name": "Surround right volume"
+      }
+    },
+    "switch": {
+      "clear_voice": {
+        "name": "Clear voice"
+      },
+      "bass_extension": {
+        "name": "Bass extension"
+      }
+    }
+  }
+}
